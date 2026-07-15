@@ -40,6 +40,47 @@ npm run dev
 - Client runs on: [http://localhost:5173](http://localhost:5173)
 - API Backend runs on: [http://localhost:5000](http://localhost:5000)
 
+- Architecture
+
+                USER
+
+                  |
+                  |
+             Landing Page
+                  |
+                  |
+         -----------------------
+         |                     |
+     User Login            Admin Login
+         |                     |
+         |                     |
+      Dashboard          Operations Center
+         |                     |
+         |                     |
+    Report Lost Item      Analytics
+         |                Reports
+         |                Users
+      AI Matching         Recovery Rate
+         |                Emergency Cases
+         |
+      Claim Request
+         |
+      Secure Chat
+         |
+      Handover
+         |
+    Mark as Recovered
+         |
+      Reward System
+         |
+     Recovery Timeline
+         |
+     Successfully Returned
+         |
+      MongoDB Atlas
+         |
+      Cloudinary Storage
+
 ## Deployment
 
 - **Frontend (Vercel)**: Point Vercel to this repository. The root-level `vercel.json` will automatically build the React app and deploy it.
